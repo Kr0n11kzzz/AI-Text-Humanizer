@@ -1,0 +1,5 @@
+nltk==3.8.1
+synonyms==3.16.1
+regex==2023.10.3
+textblob==0.17.1
+language-tool-python==2.7.1
